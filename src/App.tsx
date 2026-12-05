@@ -210,8 +210,9 @@ export function App() {
       <div className="page">
       <main id="top">
         <section className="hero no-print">
-          <p className="eyebrow">A weeknight, not a semester</p>
-          <h1>The lessons school doesn’t put on the test.</h1>
+          <p className="eyebrow">Small and simple things</p>
+          <h1>Little lessons that bring great things to pass</h1>
+          <p className="citation">Alma 37:6</p>
           <p className="lede">
             Pick a category — money, character, friendship, work, or this week’s Come, Follow Me. Grok drafts a short fireside: a story, a few principles, questions for each age, and one thing to practice before next week.
           </p>
