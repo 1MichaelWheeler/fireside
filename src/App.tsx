@@ -155,10 +155,7 @@ export function App() {
         <div className="top-inner">
           <a className="brand" href="#top">
             <Flame />
-            <span>
-              <strong>Fireside</strong>
-              <em>Gather, learn, and grow together</em>
-            </span>
+            <strong>Fireside</strong>
           </a>
           <div className="header-actions">
             <span className="grok-pill">Built with Grok</span>
