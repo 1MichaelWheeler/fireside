@@ -1,0 +1,26 @@
+{
+  "name": "fireside",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "description": "Family lessons for the things school doesn't teach. Draft a weeknight fireside with Grok, or follow the 2026 Come, Follow Me schedule.",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc --noEmit && vite build",
+    "preview": "vite preview",
+    "test": "vitest run"
+  },
+  "dependencies": {
+    "react": "^19.0.0",
+    "react-dom": "^19.0.0"
+  },
+  "devDependencies": {
+    "@types/react": "^19.0.0",
+    "@types/react-dom": "^19.0.0",
+    "@vitejs/plugin-react": "^4.3.4",
+    "typescript": "^5.7.2",
+    "vite": "^6.0.6",
+    "vitest": "^3.0.5"
+  },
+  "license": "MIT"
+}
