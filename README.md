@@ -1,5 +1,7 @@
 # Fireside
 
+Live site: [https://1michaelwheeler.github.io/fireside/](https://1michaelwheeler.github.io/fireside/)
+
 Fireside is a small, unofficial app for parents who want to teach the things school does not put on the test. Pick a category and a topic — money, character, friendship, work, safety, health, or this week’s [Come, Follow Me](https://www.churchofjesuschrist.org/study/manual/come-follow-me-for-home-and-church-old-testament-2026?lang=eng) reading — and it drafts a lesson short enough for a weeknight at the table.
 
 A lesson has:
@@ -37,7 +39,11 @@ npm run build   # typecheck and static build into dist/
 npm run preview # serve the built site
 ```
 
-`dist/` is a static site. Any host that can serve files will do. There is no server to deploy.
+`dist/` is a static site. There is no server.
+
+## GitHub Pages
+
+Pushes to `main` run [`.github/workflows/deploy.yml`](.github/workflows/deploy.yml). The workflow installs dependencies, builds with `npm run build`, uploads `dist/` with `actions/upload-pages-artifact`, and publishes it with `actions/deploy-pages`. Vite’s `base` is `/fireside/`, so the site is served at [https://1michaelwheeler.github.io/fireside/](https://1michaelwheeler.github.io/fireside/). In the repository settings, Pages should use **GitHub Actions** as the source.
 
 ## How Grok is used
 
