@@ -157,7 +157,7 @@ export function App() {
             <Flame />
             <span>
               <strong>Fireside</strong>
-              <em>Lessons for the family table</em>
+              <em>Gather, learn, and grow together</em>
             </span>
           </a>
           <div className="header-actions">

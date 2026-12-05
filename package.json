@@ -3,7 +3,7 @@
   "private": true,
   "version": "1.0.0",
   "type": "module",
-  "description": "Family lessons for the things school doesn't teach. Draft a weeknight fireside with Grok, or follow the 2026 Come, Follow Me schedule.",
+  "description": "Gather, learn, and grow together. Draft a weeknight fireside with Grok, or follow the 2026 Come, Follow Me schedule.",
   "scripts": {
     "dev": "vite",
     "build": "tsc --noEmit && vite build",

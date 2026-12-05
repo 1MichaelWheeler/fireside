@@ -1,8 +1,10 @@
 # Fireside
 
+Gather, learn, and grow together.
+
 Live site: [https://1michaelwheeler.github.io/fireside/](https://1michaelwheeler.github.io/fireside/)
 
-Fireside is a small, unofficial app for parents who want to teach the things school does not put on the test. Pick a category and a topic — money, character, friendship, work, safety, health, or this week’s [Come, Follow Me](https://www.churchofjesuschrist.org/study/manual/come-follow-me-for-home-and-church-old-testament-2026?lang=eng) reading — and it drafts a lesson short enough for a weeknight at the table.
+Fireside is a small, unofficial app for parents. Pick a category and a topic — money, character, friendship, work, safety, health, or this week’s [Come, Follow Me](https://www.churchofjesuschrist.org/study/manual/come-follow-me-for-home-and-church-old-testament-2026?lang=eng) reading — and it drafts a lesson short enough for a weeknight at the table.
 
 A lesson has:
 
